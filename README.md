@@ -79,13 +79,6 @@ go test ./...      # run the tests
 
 The icon of the app is `resources/icon.png`.
 
-### Adding to it
+### Development plan
 
-- A browser: a line in `internal/platform/windows/browsers.go`.
-- A cache: an entry in `internal/platform/windows/caches.go`.
-- A file type for the colors of the map: `internal/treemap/kind.go`.
-- Support for Linux: methods in `internal/platform/linux`. `platform.go` lists
-  what a system has to offer. The app already builds for Linux, with
-  `internal/platform/portable` for what Go offers everywhere: it scans folders
-  and moves files to the trash, but does not know the drives, the caches and the
-  scheduler there yet.
+- Support for Linux
