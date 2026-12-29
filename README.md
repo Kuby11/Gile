@@ -23,7 +23,7 @@ project uses, and all dependencies, by itself. No C compiler is needed.
 1. Clone the project, with the address of its repository:
 
    ```sh
-   git clone <repository-url> gile
+   git clone https://github.com/Kuby11/Gile
    cd gile
    ```
 
